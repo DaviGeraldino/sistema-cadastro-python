@@ -36,4 +36,5 @@ sistema-cadastro-python/
 
 ## Autor
 
-Projeto desenvolvido para fins de estudo em Python.
+Projeto desenvolvido para fins de estudo em Python. 
+Desenvlovido por Davi Geraldino Silva
