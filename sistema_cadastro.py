@@ -102,8 +102,7 @@ qual o indice  do cadastro que você quer remover? o indice começa de 0,1,2,3..
 
     except ValueError:          # condição caso o usuário não digite um numero 
         print("Digite apenas números")
-        input("Aperte ENTER para sair: ")
-
+        input("Aperte ENTER para sair: ") 
     input("pressione ENTER para continuar: ")
     return lista_cadastro
 
